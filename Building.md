@@ -13,6 +13,8 @@ The javascript I used, was sort of easy but also very difficult to understand. I
 
 https://github.com/smolgeorgie/fix-the-flow-interactive-website/assets/144005439/966e9faa-7941-4811-82bb-9fd5d08af77d
 
+### Explanation
+
 The interaction you see, is a responsive navigation bar that fold open and closes when you click on the > button. It will expand text, from just a logo to logo and text. 
 
 ### Javascript code
