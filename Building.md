@@ -16,6 +16,7 @@ https://github.com/smolgeorgie/fix-the-flow-interactive-website/assets/144005439
 ### Explanation
 
 The interaction you see, is a responsive navigation bar that fold open and closes when you click on the > button. It will expand text, from just a logo to logo and text. 
+The explanation is written inside the javascript code, that will let you see what every selector does and wants to do. See below: 
 
 ### Javascript code
 
